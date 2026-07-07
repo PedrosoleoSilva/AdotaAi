@@ -1,6 +1,7 @@
 package com.br.pedroso.FIT.model;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.time.LocalDateTime;
@@ -14,6 +15,9 @@ public class Pets {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+
+    @Column(nullable = false)
+    @NotBlank
     private String tipoAnimal;
 
     private String nome;
